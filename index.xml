@@ -6,8 +6,15 @@
     <description>Recent content on PR Tracker Mail Archive</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kaswary.github.io/PR-Tracker-pages/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PR Tracker Weekly Report</title>
+      <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-07/</link>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-07/</guid>
+      <description>Summary 本次汇总覆盖 2026-12-02 – 2026-12-07 时间范围，涉及仓库 sgl-project/sglang, vllm-project/vllm, NVIDIA/nccl, sgl-project/sgl-flash-attn, vllm-project/flash-attention, huggingface/transformers, ggml-org/llama.cpp, ROCm/mori, deepseek-ai/DeepGEMM, deepseek-ai/DeepEP, deepseek-ai/FlashMLA, deepseek-ai/awesome-deepseek-integration, deepseek-ai/awesome-deepseek-agent, deepseek-ai/DeepJIT, deepseek-ai/DeepSelect, deepseek-ai/DeepGEMM-Ascend, deepseek-ai/DeepInfer，共计 2229 个 PR。&#xA;邮件汇总：https://kaswary.github.io/PR-Tracker-pages/mails/&#xA;TL;DR： - sgl-project/sglang：本期聚焦推理质量与性能：确定性推理覆盖至Marlin MoE与HC mix内核，修复FP8 MoE量化解耦、CUDA graph共享专家漂移等多处精度缺陷；Ascend端新增head_dim&gt;128 prefill加速、MoE算子融合等大幅提速；另完善Rust前端Beam支持、快照共享LoRA/压缩权重、router与CI自动化及多项后端兼容性修复。&#xA;- vllm-project/vllm：本周期修复权重重载与KV缓存多处状态一致性缺陷，beam search新增提前停止大幅提速，修正多个API端点行为对齐上游语义，并改进投机解码与DP负载均衡。&#xA;- NVIDIA/nccl：本周期聚焦稳定性修复：GDAKI 非定时 flush 现同时等待主备 QP，解决弱计数器更新滞后；CFT 探测阶段实测创建 fabric endpoint，避免无 IMEX 节点误报支持；修复链式 shrink 下共享通信子 owner 指针悬挂导致的 proxy 挂起，均不改变现有接口。&#xA;- sgl-project/sgl-flash-attn：修复FA3分页KV下TMA整块加载残留NaN污染输出的缺陷；为消除batch组成引起的结果不一致，仅在确定性推理时固定kernel分块，避免常规decode变慢&#xA;- vllm-project/flash-attention：apply_rotary 放宽 dtype 限制，BF16/FP16 输入可直接搭配 FP32 cos/sin 计算，结果逐位一致，峰值内存由约 80 MiB 降至 20 MiB。</description>
+    </item>
     <item>
       <title>PR Tracker Weekly Report</title>
       <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-03/</link>
