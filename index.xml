@@ -6,8 +6,15 @@
     <description>Recent content on PR Tracker Mail Archive</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kaswary.github.io/PR-Tracker-pages/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PR Tracker Weekly Report</title>
+      <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-10/</link>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-10/</guid>
+      <description>Summary 本次汇总覆盖 2026-12-06 – 2026-12-10 时间范围，涉及仓库 sgl-project/sglang, vllm-project/vllm, NVIDIA/nccl, vllm-project/flash-attention, ai-dynamo/aiconfigurator, huggingface/transformers, ggml-org/llama.cpp, ROCm/mori, deepseek-ai/DeepGEMM, deepseek-ai/DeepEP, deepseek-ai/FlashMLA, deepseek-ai/awesome-deepseek-integration, deepseek-ai/3FS, deepseek-ai/awesome-deepseek-agent, deepseek-ai/DeepGEMM-Ascend, deepseek-ai/DeepInfer，共计 2059 个 PR。&#xA;邮件汇总：https://kaswary.github.io/PR-Tracker-pages/mails/&#xA;TL;DR： - sgl-project/sglang：扩展Intel Arc等多硬件和分布式推理，完善投机解码、PD×DCP及NVFP4缓存链路，统一Rust协议渲染；修复兼容、崩溃与越界问题，降低通信显存开销。&#xA;- vllm-project/vllm：本周期聚焦分层KV卸载、缓存一致性与分布式调度，新增GVA模型并完善多模态支持，优化多平台MoE/注意力内核，并修复解析、权重校验、内存安全和关闭竞态问题。&#xA;- NVIDIA/nccl：GIN代理通过多QP轮询实现双端口均衡并维持操作顺序；内存卸载恢复采用连续备份与FD并发流水线，显著提升多通信器恢复效率。&#xA;- vllm-project/flash-attention：修复SM90稀疏SplitKV正确性并提速，补齐SM12x原生FA2构建，统一自定义与因果/局部掩码组合语义。&#xA;- ai-dynamo/aiconfigurator：收紧构建期依赖许可证白名单：由18项缩至OSRB认可的6项SPDX标识符，不改变运行时行为；三个依赖暂不合规，CI预计失败，需补充例外或调整依赖。&#xA;- huggingface/transformers：本周 transformers 主线聚焦性能与稳定性：量化路径接入 Triton 融合低比特内核、MoE 索引器与注意力掩码优化显著降低显存与延迟；修复 autocast 下 dtype 漂移、半精度 fp32 参数约束、ONNX/OpenVINO 导出链路、离线内核回退及生成配置污染等多处缺陷，并推进多模态输出结构统一与测试框架迁移。&#xA;- ggml-org/llama.cpp：本周期主线：MoE 专家缓存支持运行时显存释放与按上下文裁剪，投机解码状态随缓存持久化并修复可复现性；GPU 后端（CUDA/Vulkan/Metal/SYCL/OpenVINO）多维度性能优化与数值修复，新增多模型架构支持，服务端修复请求竞态与 token 校验等正确性问题。&#xA;- ROCm/mori：UMBP 前缀缓存持续优化：L1 存储写关闭、load-and-remove、租户配额、eager offload 与 GPU 中继拷贝显著提升命中率与带宽；同时落地 eager refill、FlyDSL 0.5 缓存复用、SDMA 队列 kick 修复及拓扑共享等稳定性与性能改进。</description>
+    </item>
     <item>
       <title>PR Tracker Weekly Report</title>
       <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-07/</link>
