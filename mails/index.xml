@@ -6,8 +6,15 @@
     <description>Recent content in Mails on PR Tracker Mail Archive</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kaswary.github.io/PR-Tracker-pages/mails/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PR Tracker Weekly Report</title>
+      <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-14/</link>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-14/</guid>
+      <description>Summary 本次汇总覆盖 2026-12-10 – 2026-12-14 时间范围，涉及仓库 sgl-project/sglang, vllm-project/vllm, NVIDIA/nccl, vllm-project/flash-attention, huggingface/transformers, ggml-org/llama.cpp, ROCm/mori, deepseek-ai/DeepGEMM, deepseek-ai/DeepEP, deepseek-ai/FlashMLA, deepseek-ai/DeepSeek-VL2, deepseek-ai/DeepSeek-V3, deepseek-ai/DeepSeek-Coder, deepseek-ai/awesome-deepseek-integration, deepseek-ai/Janus, deepseek-ai/3FS, deepseek-ai/DeepSeek-OCR, deepseek-ai/TileKernels, deepseek-ai/DeepJIT, deepseek-ai/DeepGEMM-Ascend, deepseek-ai/DeepInfer，共计 2129 个 PR。&#xA;邮件汇总：https://kaswary.github.io/PR-Tracker-pages/mails/&#xA;TL;DR： - sgl-project/sglang：SGLang 本周期聚焦推理内核与系统稳定性：修复推测解码、LoRA、MoE、KV cache 及采样内核多处溢出与越界缺陷，改进多卡并行加载一致性，新增昇腾 NPU 多模型与 MXFP4 KV 支持，优化显存/内存占用与 CI 流程。&#xA;- vllm-project/vllm：本周期主线：稀疏MLA/GDN、MoE量化（NVFP4/Marlin批量化重排）与批不变性等多条性能优化落地，TTFT/吞吐及显存显著改善；同时修复大量正确性与稳定性问题（工具解析流式一致性、量化scale处理、权重加载与缓存失效），并新增调度策略可插拔框架、按层KV精度、跨TP的P/D分离等架构能力。&#xA;- NVIDIA/nccl：本周期多项修复与优化：GenK LL128 缓冲按需分配大幅降低内存占用；GIN MRC 计数器竞态修复并放宽编译门控；修正 GIN 参数校验、非阻塞窗口注册返回值、split 撤销空指针及 cuMem 共享内存残留；mlx5 SF 拓扑归属恢复；新增每 context 多 QP 配置使 bond 双口带宽翻倍；优化 profiler 热路径开销并强化算子参数校验。&#xA;- vllm-project/flash-attention：本周期以正确性与稳定性修复为主：修复 SM90 cute 接口 mask_mod 与 causal/滑窗掩码未叠加、FA2 SplitKV 早期退出 LSE 越界写、paged attention 尾部 tile 越界读，以及 varlen block-sparse 在小 KV tile 下的索引错误，消除非法访存，显著降低数值偏差，vLLM 等下游 R-SWA 路径正确性得以恢复。</description>
+    </item>
     <item>
       <title>PR Tracker Weekly Report</title>
       <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-10/</link>
