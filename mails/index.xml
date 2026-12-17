@@ -6,8 +6,15 @@
     <description>Recent content in Mails on PR Tracker Mail Archive</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kaswary.github.io/PR-Tracker-pages/mails/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PR Tracker Weekly Report</title>
+      <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-17/</link>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-17/</guid>
+      <description>Summary 本次汇总覆盖 2026-12-13 – 2026-12-17 时间范围，涉及仓库 sgl-project/sglang, vllm-project/vllm, NVIDIA/nccl, huggingface/transformers, ggml-org/llama.cpp, ROCm/mori, deepseek-ai/DeepGEMM, deepseek-ai/DeepEP, deepseek-ai/FlashMLA, deepseek-ai/DeepSeek-VL2, deepseek-ai/DeepSeek-V3, deepseek-ai/awesome-deepseek-integration, deepseek-ai/3FS, deepseek-ai/TileKernels, deepseek-ai/awesome-deepseek-agent, deepseek-ai/DeepGEMM-Ascend, deepseek-ai/DeepEP-Ascend, deepseek-ai/DeepInfer，共计 2228 个 PR。&#xA;邮件汇总：https://kaswary.github.io/PR-Tracker-pages/mails/&#xA;TL;DR： - sgl-project/sglang：本周期重点：完善DeepSeek/GLM等模型工具调用解析与流式语义修复；PD分离架构下路由器元数据化图像传输降开销；ROCm/昇腾/NPU多后端性能优化（分片验证、W8A8量化、稀疏注意力TP分片）；另含Triton核编译缓存、HiCache选择性恢复及多处稳定性与兼容性修复。&#xA;- vllm-project/vllm：ROCm/AMD内核融合与调优成主线，ShortConv、MoE、归一化融合等显著提升MI350X与RDNA4吞吐；同时批量修复流式工具调用解析、提示注入防护等正确性问题，并扩展Radeon硬件CI覆盖。&#xA;- NVIDIA/nccl：本周期多项稳定性与性能改进：修复中止时等待不退出与销毁延迟问题、P2P 失败路径内存泄漏、RoCE GID 索引校验及非对齐 reduce 性能，并优化 GenK 内存布局、升级 pace 扩展。&#xA;- huggingface/transformers：本月主线：新增 Aion、Praxis、BASED 等模型架构接入；重点修复 DETR 系列多项训练缺陷（辅助损失 LayerNorm 回写、多进程损失归约、坐标参考系）、GQA 张量并行与多模态 RoPE 位置计算错误；优化 serving 遥测、Continuous Batching 兼容性检查、Triton/内核加速及 ROCm 混合注意力性能；并改进内核设备刷新、静态缓存编译稳定性与多类加载警告误报。&#xA;- ggml-org/llama.cpp：本周期主线：多后端性能优化（CUDA/Metal/SYCL/Hexagon/OpenVINO/新增PPU）、GLU显存复用、RPC对等通信、MTP采样提速；修复多处精度/内存/安全问题（MoE多设备缓存、KV共享污染、CUDA融合累加精度、Vulkan conv3d精度、AMX堆损坏、mmap预读）；server新增请求体上限与pinned缓存池参数，聊天界面重构，v1.2.0发布。&#xA;- ROCm/mori：本周期聚焦三条主线：融合算子体系持续演进，新增 MegaMoeOp、bf16 GEMM-A2A 路径及解码融合算子，并通过 fusion hooks 与去除逐 tile fence 提升性能；修复 gfx1250 EP barrier 多处死锁与内存 teardown 泄漏、释放 Python GIL；UMBP 补齐集群级池规则、自动调优、设置服务与 SSD 数据完整性保护，并强化 CI 诊断。</description>
+    </item>
     <item>
       <title>PR Tracker Weekly Report</title>
       <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-14/</link>
