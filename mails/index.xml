@@ -6,8 +6,15 @@
     <description>Recent content in Mails on PR Tracker Mail Archive</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kaswary.github.io/PR-Tracker-pages/mails/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PR Tracker Weekly Report</title>
+      <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-21/</link>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-21/</guid>
+      <description>Summary 本次汇总覆盖 2026-12-16 – 2026-12-21 时间范围，涉及仓库 sgl-project/sglang, vllm-project/vllm, NVIDIA/nccl, vllm-project/flash-attention, huggingface/transformers, ggml-org/llama.cpp, ROCm/mori, deepseek-ai/DeepSpec, deepseek-ai/DeepGEMM, deepseek-ai/DeepEP, deepseek-ai/DeepSeek-V3, deepseek-ai/DeepSeek-R1, deepseek-ai/DeepSeek-Coder, deepseek-ai/awesome-deepseek-integration, deepseek-ai/DeepSeek-Math, deepseek-ai/3FS, deepseek-ai/TileKernels, deepseek-ai/awesome-deepseek-agent, deepseek-ai/DeepJIT, deepseek-ai/deepseek-recipe, deepseek-ai/DeepGEMM-Ascend, deepseek-ai/DeepEP-Ascend, deepseek-ai/DeepInfer，共计 2396 个 PR。&#xA;邮件汇总：https://kaswary.github.io/PR-Tracker-pages/mails/&#xA;TL;DR： - sgl-project/sglang：本周期聚焦推理内核与稳定性优化：新增 cuDNN 注意力后端，广泛引入 Triton 位精确融合内核（RoPE、RMSNorm、GELU、MoE）降低启动开销与显存；升级 Rust tokenizer 显著提升编解码性能；修复调度竞态、越界访问、流式解析等多类正确性问题，并强化 ARM64、GH200 等平台兼容性。&#xA;- vllm-project/vllm：本周期集中修复低精度量化与 KV 缓存卸载路径的数值、布局及稳定性问题，优化投机解码与 MoE 路由性能，增强多模态工具解析及配置校验，并改进测试与 CI 基础设施。&#xA;- NVIDIA/nccl：本周期以稳定性修复为主：修复共享内存连接在缺失NUMA信息时的失败、socket及对称内存相关资源泄漏、IB发送FIFO跨缓存行可见性问题；并新增分组ReduceScatter融合（默认关闭、多节点约2倍提升）、优化GDRCopy分组接收、支持中止时Gin等待及时退出。&#xA;- vllm-project/flash-attention：回移植上游CuTe-DSL实现，补齐Blackwell（SM100/103/107/120/121）上head_dim=512前向及GQA MLA解码内核支持，并优化FA2 GQA decode零拷贝视图传参以消除冗余复制，延迟最高降低约33%，各架构测试通过且接口兼容。&#xA;- huggingface/transformers：本周期重点修复生成、量化缓存、注意力精度与分词回归，补齐模型能力，优化 OpenVINO 导出和权重流式转换，并加强上传告警及 pytest 测试迁移。&#xA;- ggml-org/llama.cpp：多后端提速，完善量化矩阵乘与注意力融合，修复精度、调度及显存问题；新增推测解码、循环状态量化与专家缓存预热，对齐分词和服务端接口，修复并发竞态与媒体解析风险。&#xA;- ROCm/mori：优化MoE/GEMM与通信性能，修复wave32路由、HIP错误泄漏及共享内存/VMM堆问题；强化UMBP副本安全、并行驱逐与缓存管理，并清理冗余代码和文档。</description>
+    </item>
     <item>
       <title>PR Tracker Weekly Report</title>
       <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-17/</link>
