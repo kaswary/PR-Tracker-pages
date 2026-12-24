@@ -6,8 +6,15 @@
     <description>Recent content on PR Tracker Mail Archive</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kaswary.github.io/PR-Tracker-pages/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PR Tracker Weekly Report</title>
+      <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-24/</link>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-24/</guid>
+      <description>Summary 本次汇总覆盖 2026-12-21 – 2026-12-24 时间范围，涉及仓库 sgl-project/sglang, vllm-project/vllm, NVIDIA/nccl, sgl-project/sgl-flash-attn, vllm-project/flash-attention, huggingface/transformers, ggml-org/llama.cpp, ROCm/mori, deepseek-ai/DeepSpec, deepseek-ai/DeepGEMM, deepseek-ai/DeepEP, deepseek-ai/FlashMLA, deepseek-ai/DeepSeek-VL2, deepseek-ai/awesome-deepseek-coder, deepseek-ai/awesome-deepseek-integration, deepseek-ai/3FS, deepseek-ai/DeepSeek-OCR, deepseek-ai/awesome-deepseek-agent, deepseek-ai/DeepJIT, deepseek-ai/DeepSelect, deepseek-ai/deepseek-recipe, deepseek-ai/clangd-ascend, deepseek-ai/DeepGEMM-Ascend, deepseek-ai/DeepEP-Ascend, deepseek-ai/DeepInfer，共计 2217 个 PR。&#xA;邮件汇总：https://kaswary.github.io/PR-Tracker-pages/mails/&#xA;TL;DR： - sgl-project/sglang：新增 GLM-5.4 多模态推理与部署；深化 MoE 融合、通信隐藏、投机解码等多硬件性能优化；重构 KV 缓存与调度资源管理修复分配竞态；增强旧架构 FP8 兼容与异常隔离。&#xA;- vllm-project/vllm：本周期主线：Nemotron/Mistral/MoE 等模型的推理性能优化（专家并行、DCP、monokernel、内核向量化），调度器与缓存复用改进，多模态与工具调用解析修复，以及权重重载、流同步等正确性缺陷修复，整体提升吞吐与稳定性。&#xA;- NVIDIA/nccl：本周期多项优化：新增接口查询实际选用的网络插件名；TIDE 修复 rail 场景误检 NVLS 依赖，并优化 RMA 上下文轮转缓解 QP 串行化；单节点小包 LL AllReduce 提升线程利用；移除 shadow memory pool 显著降低每 communicator 显存开销；修复监控工具跨事件截断卡死。</description>
+    </item>
     <item>
       <title>PR Tracker Weekly Report</title>
       <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-21/</link>
