@@ -6,8 +6,15 @@
     <description>Recent content on PR Tracker Mail Archive</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kaswary.github.io/PR-Tracker-pages/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PR Tracker Weekly Report</title>
+      <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-28/</link>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-28/</guid>
+      <description>Summary 本次汇总覆盖 2026-12-23 – 2026-12-28 时间范围，涉及仓库 sgl-project/sglang, vllm-project/vllm, NVIDIA/nccl, vllm-project/flash-attention, huggingface/transformers, ggml-org/llama.cpp, ROCm/mori, deepseek-ai/DeepGEMM, deepseek-ai/DeepEP, deepseek-ai/FlashMLA, deepseek-ai/EPLB, deepseek-ai/DeepSeek-VL2, deepseek-ai/DeepSeek-V3, deepseek-ai/DeepSeek-V3.2-Exp, deepseek-ai/awesome-deepseek-integration, deepseek-ai/3FS, deepseek-ai/DeepSeek-OCR, deepseek-ai/TileKernels, deepseek-ai/awesome-deepseek-agent, deepseek-ai/DeepJIT, deepseek-ai/DeepSelect, deepseek-ai/DeepEP-Ascend, deepseek-ai/DeepInfer，共计 2460 个 PR。&#xA;邮件汇总：https://kaswary.github.io/PR-Tracker-pages/mails/&#xA;TL;DR： - sgl-project/sglang：优化多硬件底层算子性能，修复推测解码、MoE路由及KV缓存的内存泄漏与精度缺陷；增强多模态与工具调用解析稳定性，完善基准测试与L3缓存模拟器的资源约束仿真。&#xA;- vllm-project/vllm：本期聚焦稳定性与性能：修复多个模型启动崩溃与KV缓存/调度竞态（Mamba投机解码、前缀缓存、Mooncake/NIXL传输），CPU卸载管理器移至子进程并支持跨调度器共享，新增ROCm attention split-KV、CUDA Graph一致性检查、延迟分层调度器及多项参数校验前置，整体提升多后端正确性与长上下文吞吐。&#xA;- NVIDIA/nccl：NCCL 本周期聚焦稳定性与兼容性修复：修复多节点 rank 间配置不一致（buffer 大小、NET 延迟、NVLink 标志未对齐）导致的集合通信错误与挂起，解决通信器分割场景下 NVLS 共享资源初始化崩溃、CUDA Graph 缓冲区注册不一致，以及多处资源泄漏与错误路径清理；同时优化 sm_86 共享内存 carveout 提升通信计算重叠性能，缓存 FD 回退降低无 IMEX 环境分配延迟，并通过 ncclCommQueryProperties 暴露 NET 插件名称。&#xA;- vllm-project/flash-attention：修复varlen前向中非paged内核的LSE布局错误转置问题，避免批量大于1时GQA/MQA解码结果错乱，并新增回归测试验证。&#xA;- huggingface/transformers：本周期 transformers 更新以缺陷修复与稳健性为主：修复模型加载（旧检查点权重重命名、分词器 BPE/词表解析）、生成与缓存行为（inputs_embeds 池化、滑动窗口/量化缓存内存、采样对齐）、MoE 负载均衡损失精度，并增强导出兼容（OpenVINO/ExecuTorch 按版本走原生算子）、torch.</description>
+    </item>
     <item>
       <title>PR Tracker Weekly Report</title>
       <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-24/</link>
