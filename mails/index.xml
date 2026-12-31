@@ -6,8 +6,15 @@
     <description>Recent content in Mails on PR Tracker Mail Archive</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://kaswary.github.io/PR-Tracker-pages/mails/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>PR Tracker Weekly Report</title>
+      <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-31/</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-31/</guid>
+      <description>Summary 本次汇总覆盖 2026-12-27 – 2026-12-31 时间范围，涉及仓库 sgl-project/sglang, vllm-project/vllm, NVIDIA/nccl, vllm-project/flash-attention, huggingface/transformers, ggml-org/llama.cpp, ROCm/mori, deepseek-ai/DeepGEMM, deepseek-ai/DeepEP, deepseek-ai/DeepSeek-VL2, deepseek-ai/awesome-deepseek-integration, deepseek-ai/3FS, deepseek-ai/TileKernels, deepseek-ai/awesome-deepseek-agent, deepseek-ai/DeepJIT, deepseek-ai/deepseek-recipe, deepseek-ai/DeepGEMM-Ascend, deepseek-ai/DeepEP-Ascend, deepseek-ai/DeepInfer，共计 2148 个 PR。&#xA;邮件汇总：https://kaswary.github.io/PR-Tracker-pages/mails/&#xA;TL;DR： - sgl-project/sglang：本周期聚焦跨平台内核优化与调度升级，引入显存驻留治理与OOM恢复。修复通信挂起、静默丢弃及数值异常，增强MoE、长上下文与FP8量化，提升推理吞吐与稳定性。&#xA;- vllm-project/vllm：本周期重点优化多平台推理、量化与投机解码性能，完善KV分层卸载的一致性、并发及I/O重叠，并强化安全校验、接口兼容与部署稳定性。&#xA;- NVIDIA/nccl：强化NCCL异常与资源安全：修复组线程创建、事件越界及QP失败卡死，完善cuMem释放与低显存注册，并按能力缓存内存句柄回退，降低初始化与分配开销。&#xA;- vllm-project/flash-attention：恢复非滑动窗口层的变长批次长度排序，依据window而非is_local避免CUDA图元数据错配，使共享前缀请求命中L2，并发16至64时吞吐最高提升51%。&#xA;- huggingface/transformers：serve新增张量并行与PEFT适配器加载；Trainer修复检查点中断、loss加权及超参搜索；多模型修正批量填充推理掩码与MoE路由一致性；扩展全图编译与导出兼容。&#xA;- ggml-org/llama.cpp：本周期以性能优化与稳定性修复为主线：CUDA/Vulkan/Metal/SYCL 等后端大幅提升量化矩阵乘、softmax、MoE 缓存与解码吞吐；新增 MXFP6、IQ2/IQ3 等量化支持及 boris2 等新架构；修复多处内存泄漏、越界、溢出与 tokenizer/grammar 精度问题。&#xA;- ROCm/mori：gfx1250 上 fast EP 通用表行覆盖更多形状、LL128/push combine 扩展且 EP4/EP8 延迟降低；L1 master 首块写入、节点连接与 KV 块上报路径完善，含 AINIC 固件规避、XGMI 失败排空及内存注册容错，并新增层间传输字节级指标与 by_slot 紧凑前缀读取协议。</description>
+    </item>
     <item>
       <title>PR Tracker Weekly Report</title>
       <link>https://kaswary.github.io/PR-Tracker-pages/mails/pr_tracker_multi_repo_2026-12-28/</link>
